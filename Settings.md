@@ -9,6 +9,7 @@
    * bottom left, 
    * bottom right
 *  ```Background Color``` -  background Conor for discount area
+![](https://github.com/boris1988/module-product-labels/blob/main/images/general.png)
 
 ## How to enable Product Attribute labels
 *  ```Store -> Configuration -> BPerevyazko -> Product Labels -> Product Attribute labels -> Enable = Yes```
@@ -53,3 +54,4 @@ Next list of attributes excluded from the list:
        - `email_template`,
        - `allow_message`,
        - `swatch_image`
+![](https://github.com/boris1988/module-product-labels/blob/main/images/labels.png)
